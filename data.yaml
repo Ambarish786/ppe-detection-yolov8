@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['hand_glove', 'head_helmet', 'person', 'vest']
+
+roboflow:
+  workspace: nishank-5im4k
+  project: ppe-kit-detection-pzbnj
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/nishank-5im4k/ppe-kit-detection-pzbnj/dataset/1
